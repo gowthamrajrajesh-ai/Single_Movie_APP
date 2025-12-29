@@ -98,8 +98,8 @@ fun MovieUI(viewModel: MovieViewModel = viewModel()) {
             .fillMaxSize()
             .background(Color(0xFFF5F5F5)),
         contentPadding = PaddingValues(16.dp)
-    ) {
-
+    )
+    {
         // 🎬 Poster
         item {
             AsyncImage(
@@ -143,13 +143,13 @@ fun MovieUI(viewModel: MovieViewModel = viewModel()) {
             ) {
                 Column(modifier = Modifier.padding(16.dp)) {
 
-                    InfoRow("Genre", movie!!.genre)
-                    InfoRow("Released", movie!!.released)
-                    InfoRow("Director", movie!!.director)
-                    InfoRow("Writer", movie!!.writer)
-                    InfoRow("Actors", movie!!.actors)
-                    InfoRow("Box Office", movie!!.boxOffice)
-                    InfoRow("Awards", movie!!.awards)
+                    InfoRow("Genre:", movie!!.genre)
+                    InfoRow("Released:", movie!!.released)
+                    InfoRow("Director:", movie!!.director)
+                    InfoRow("Writer:", movie!!.writer)
+                    InfoRow("Actors:", movie!!.actors)
+                    InfoRow("Box Office:", movie!!.boxOffice)
+                    InfoRow("Awards:", movie!!.awards)
                 }
             }
         }
@@ -184,6 +184,8 @@ fun InfoRow(label: String, value: String?) {
             fontSize = 13.sp,
             color = Color.Gray
         )
+
+
         Text(
             text = value ?: "-",
             fontSize = 16.sp,
